@@ -1,4 +1,4 @@
-package org.example;
+package org.example.Factories;
 
 import org.example.interfaces.Pants;
 import org.example.interfaces.Shoes;
