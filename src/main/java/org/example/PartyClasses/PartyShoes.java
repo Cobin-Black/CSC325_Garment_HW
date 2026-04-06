@@ -4,34 +4,30 @@ import org.example.interfaces.Shoes;
 
 public class PartyShoes implements Shoes
 {
+    private Size currentSize;
 
     @Override
     public void brand()
     {
-
+        System.out.println("Jimmy Choo");
     }
 
     @Override
     public void type()
     {
-
+        System.out.println("High Heel");
     }
 
     @Override
-    public void size()
+    public void size(Size size)
     {
-
+        this.currentSize = size;
+        System.out.println("The size of your high heel is: " + size);
     }
 
     @Override
     public void color()
     {
-
-    }
-
-    @Override
-    public void wear()
-    {
-
+        System.out.println("You are wearing nice black high heals.");
     }
 }
