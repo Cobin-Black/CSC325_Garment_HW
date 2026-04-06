@@ -10,7 +10,5 @@ public interface Pants
 
     void color();
 
-    void wear();
-
     void alter();
 }

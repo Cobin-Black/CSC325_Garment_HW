@@ -10,7 +10,5 @@ public interface Tops
 
     void color();
 
-    void wear();
-
     void alter();
 }

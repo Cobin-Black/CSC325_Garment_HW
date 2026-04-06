@@ -11,6 +11,4 @@ public interface Shoes
     void size(Size size);
 
     void color();
-
-    void wear();
 }
