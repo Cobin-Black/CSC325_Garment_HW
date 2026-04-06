@@ -2,6 +2,7 @@ package org.example.PartyClasses;
 
 import org.example.interfaces.Tops;
 
+//This represents the party tops for the garment factory
 public class PartyTops implements Tops
 {
     private Size currentSize;

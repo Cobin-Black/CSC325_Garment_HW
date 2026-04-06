@@ -2,6 +2,7 @@ package org.example.CasualClasses;
 
 import org.example.interfaces.Pants;
 
+//This represents the causal pants for the garment factory
 public class CasualPants implements Pants
 {
     private Length currentLength;

@@ -2,6 +2,7 @@ package org.example.ProfClasses;
 
 import org.example.interfaces.Tops;
 
+//This represents the professional tops for the garment factory
 public class ProfessionalTop implements Tops
 {
     private Size currentSize;
